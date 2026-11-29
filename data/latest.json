@@ -1,10 +1,10 @@
 {
-  "snapshot_at": "2026-11-28T20:57:01Z",
+  "snapshot_at": "2026-11-29T02:05:29Z",
   "usd_per_ounce": 3650.0,
-  "usd_inr": 92.976116,
-  "inr_per_gram": 10910.77,
-  "gold_updated_at": "2026-11-28T20:56:56Z",
-  "fx_updated_at": "Sat, 28 Nov 2026 00:02:31 +0000",
+  "usd_inr": 92.944558,
+  "inr_per_gram": 10907.06,
+  "gold_updated_at": "2026-11-29T02:05:27Z",
+  "fx_updated_at": "Sun, 29 Nov 2026 00:02:31 +0000",
   "sources": {
     "gold": "https://gold-api.com/",
     "fx": "https://www.exchangerate-api.com/docs/free"
@@ -5416,6 +5416,12 @@
       "usd_per_ounce": 3650.0,
       "usd_inr": 92.976116,
       "inr_per_gram": 10910.77
+    },
+    {
+      "timestamp": "2026-11-29T02:05:29Z",
+      "usd_per_ounce": 3650.0,
+      "usd_inr": 92.944558,
+      "inr_per_gram": 10907.06
     }
   ]
 }
