@@ -1,9 +1,9 @@
 {
-  "snapshot_at": "2026-12-10T03:45:30Z",
-  "usd_per_ounce": 3787.29,
+  "snapshot_at": "2026-12-10T18:58:02Z",
+  "usd_per_ounce": 3717.21,
   "usd_inr": 92.641502,
-  "inr_per_gram": 11280.42,
-  "gold_updated_at": "2026-12-10T03:45:07Z",
+  "inr_per_gram": 11071.69,
+  "gold_updated_at": "2026-12-10T18:57:53Z",
   "fx_updated_at": "Thu, 10 Dec 2026 00:02:32 +0000",
   "sources": {
     "gold": "https://gold-api.com/",
@@ -5566,6 +5566,12 @@
       "usd_per_ounce": 3787.29,
       "usd_inr": 92.641502,
       "inr_per_gram": 11280.42
+    },
+    {
+      "timestamp": "2026-12-10T18:58:02Z",
+      "usd_per_ounce": 3717.21,
+      "usd_inr": 92.641502,
+      "inr_per_gram": 11071.69
     }
   ]
 }
