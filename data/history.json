@@ -5938,5 +5938,11 @@
     "usd_per_ounce": 3611.0701,
     "usd_inr": 93.525357,
     "inr_per_gram": 10858.16
+  },
+  {
+    "timestamp": "2026-12-29T18:01:33Z",
+    "usd_per_ounce": 3549.48,
+    "usd_inr": 93.525357,
+    "inr_per_gram": 10672.97
   }
 ]
